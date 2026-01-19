@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>刻影 | 哪一刻要被留下，由我決定</title>
+    <!-- 引入 Google 字體：明體展現質感，黑體易於閱讀 -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&family=Noto+Sans+TC:wght@300;400&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #F5F2ED; /* 暖沙色背景 */
+            color: #3E2723; /* 深褐色文字 */
+        }
+        h1, h2, .slogan {
+            font-family: 'Noto Serif TC', serif;
+        }
+        .fade-in {
+            animation: fadeIn 1.5s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="leading-relaxed">
+
+    <!-- Header (Logo) -->
+    <header class="py-8 text-center">
+        <!-- 替換為你的 Logo 圖片 -->
+        <img src="https://via.placeholder.com/150x50?text=LOGO" alt="刻影 Logo" class="mx-auto h-12">
+    </header>
+
+    <!-- Hero Section -->
+    <section class="px-6 py-16 text-center fade-in">
+        <div class="max-w-4xl mx-auto">
+            <!-- 替換為你的主視覺大圖 -->
+            <img src="https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?auto=format&fit=crop&w=800&q=80" alt="3D卡雕主視覺" class="w-full h-80 object-cover rounded-lg shadow-xl mb-10">
+            <h1 class="text-3xl md:text-5xl font-bold tracking-widest mb-6">哪一刻要被留下<br><span class="block mt-2">由我決定</span></h1>
+            <p class="text-lg opacity-80 italic">刻下光影，賦予回憶可觸摸的深度。</p>
+        </div>
+    </section>
+
+    <!-- About Section (品牌故事) -->
+    <section class="bg-[#EAE0D5] py-20 px-6">
+        <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <!-- 替換為職人的手部特寫照片 -->
+                <img src="https://images.unsplash.com/photo-1516962215378-7fa2e137ae93?auto=format&fit=crop&w=600&q=80" alt="職人手作" class="rounded-lg shadow-lg">
+            </div>
+            <div class="md:w-1/2">
+                <h2 class="text-2xl font-bold mb-6 border-b border-[#A68A64] pb-2 inline-block">關於刻影</h2>
+                <p class="mb-4 leading-loose text-justify">
+                    我的興趣是攝影，雖然沒有強大的設備與正統技術，但我深信拍出好作品不一定要靠高級器材。
+                </p>
+                <p class="mb-4 leading-loose text-justify">
+                    在一次為家人慶生的偶然機會，我將全家人的合照轉化為 3D 紙雕藝術。看著他們臉上驚喜與驚艷的表情，我發現了我與一般攝影最大的區別。
+                </p>
+                <p class="leading-loose text-justify font-semibold">
+                    我不只是捕捉瞬間，我能讓照片變得不一樣。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section (精選作品) -->
+    <section class="py-20 px-6">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="text-2xl font-bold mb-16">精選作品</h2>
+            
+            <!-- 作品 1 -->
+            <div class="mb-20">
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="text-sm opacity-60 mb-2">原始照片</div>
+                    <div class="text-sm opacity-60 mb-2">3D 刻影作品</div>
+                </div>
+                <div class="grid grid-cols-2 gap-4 shadow-2xl rounded-xl overflow-hidden">
+                    <!-- 替換為原始照片 1 -->
+                    <img src="https://via.placeholder.com/600x600?text=Original+Photo" alt="原始照片" class="w-full aspect-square object-cover">
+                    <!-- 替換為 3D 作品照片 1 -->
+                    <img src="https://via.placeholder.com/600x600?text=3D+Art" alt="3D刻影作品" class="w-full aspect-square object-cover">
+                </div>
+                <p class="mt-4 text-sm italic text-gray-500">從平面到立體，重塑光的記憶。</p>
+            </div>
+
+            <!-- 作品 2 與 3 可依此類推複製 -->
+            <p class="text-sm text-gray-400">（作品陸續增加中...）</p>
+        </div>
+    </section>
+
+    <!-- Process Section (細節與工藝) -->
+    <section class="bg-white/30 py-20 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-2xl font-bold mb-12 text-center">工藝之美</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="relative group">
+                    <!-- 替換為側面特寫 -->
+                    <img src="https://via.placeholder.com/500x350?text=Detail+1" alt="細節特寫" class="rounded-lg shadow-md">
+                    <div class="absolute bottom-4 left-4 bg-white/80 px-4 py-1 text-sm font-bold">層次與影深</div>
+                </div>
+                <div class="relative group">
+                    <!-- 替換為工具/紙張特寫 -->
+                    <img src="https://via.placeholder.com/500x350?text=Detail+2" alt="工具特寫" class="rounded-lg shadow-md">
+                    <div class="absolute bottom-4 left-4 bg-white/80 px-4 py-1 text-sm font-bold">匠心手作</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section (感性邀約) -->
+    <section class="py-24 px-6 text-center">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="text-2xl md:text-3xl font-bold mb-8">讓我們一起，<br>為你的珍貴瞬間刻下影深。</h2>
+            <!-- 替換為你的 LINE 連結 -->
+            <a href="https://line.me/R/ti/p/@yourid" class="inline-block bg-[#3E2723] text-[#F5F2ED] px-10 py-4 rounded-full text-lg font-bold hover:bg-[#5D3A37] transition-all shadow-lg">
+                聽聽看這份感動如何製作
+            </a>
+            <p class="mt-8 text-sm opacity-50">© 刻影工作室 | 手作的溫度，記憶的深度</p>
+        </div>
+    </section>
+
+</body>
+</html>
